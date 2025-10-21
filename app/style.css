@@ -1,0 +1,50 @@
+:root {
+    --color-pastel:#FFCF71;
+    --color-soft:#FF9D00;
+    --color-main:#B6771D;
+    --color-strong:#7B542F;
+}
+
+ @font-face {
+  font-family: NunitoSans; /* set name */
+  src: url(../src/Nunito_Sans/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf); /* url of the font */
+}
+
+body{
+
+    background-color: var(--color-pastel);
+    font-family: NunitoSans; /* use font */
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-strong);
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: var(--color-pastel);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: var(--color-soft);
+}
+
+ul li a.active {
+  background-color: var(--color-soft);
+}
+
+.logo-img{
+    height: 3em;
+    width: auto;
+}
