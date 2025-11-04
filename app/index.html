@@ -1,87 +1,139 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="style.css"/>
-    <title>Curso Preparatório Solidário Formiga</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto Social Cursinho Formiga – Curso Gratuito para o ENEM</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
 </head>
 <body>
+
     <header>
         <div class="container">
             <ul>
                 <li>
-                    <img src="../src/Projeto_Logo.png" class="logo-img">
+                    
+                <img src="../src/Projeto_Logo.png" alt="Logo do Cursinho Formiga" class="logo-img">
                 </li>
-                <li> <a href="#home"><b>Home</b></a></li>
-                <li> <a href="#home"><b>Galeria</b></a></li>
-                <li> <a href="#home"><b>Sobre nós</b></a></li>
-                <li> <a href="#home"><b>Contatos</b></a></li>
-                <li> <a href="#home"><b>Calendário</b></a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#sobre">Sobre nós</a></li>
+                <li><a href="#contato">Contatos</a></li>
+                <li><a href="#calendario">Calendário</a></li>
             </ul>
         </div>
     </header>
-    <br><br><br><br>
-    <section class="banner">
-    PLACEHOLDER BANNER        <br><br><br><br>
+
+    <!-- Banner -->
+    <section id="home" class="banner">
+        <div class="container">
+            <h1>Curso Preparatório Solidário Formiga</h1>
+            <!-- TODO - Colocar Carrousel/Banner -->
+        </div>
     </section>
-    <section class="fotos">
-        <div class="carrossel">
-            <h1>Galeria de fotos</h1>
-        </div>
-        <br><br>
-        <div class="carrossel">
-    PLACEHOLDER Carrosel
-        </div>
-        <br><br><br><br>
-    </section>    
-        <section class="sobre">
-            <div class="nos">
-                <h2>Quem somos</h2>
+
+    <!-- Galeria -->
+    <section id="galeria" class="fotos">
+        <div class="container">
+            <h2 class="section-title">Galeria de Fotos</h2>
+            <div class="gallery">
+                <img src="../src/Foto_1.jpeg" alt="Foto 1">
+                <img src="../src/Foto_2.jpeg" alt="Foto 2">
+                <img src="../src/Foto_3.jpeg" alt="Foto 3">
+                <img src="../src/Foto_4.jpeg" alt="Foto 4">
             </div>
-            <P>-----------------------------------------------------------------------</P>
-        </section>
-        <br><br><br>
-    <section class="date">
-        <div class="cal">
-            <h3>Calendário</h3>
-        </div>
-        <div class="calendario">
-        PLACEHOLDER CALENDÁRIO
         </div>
     </section>
-    <br><br><br><br>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="section-title">Quem Somos</h2>
+            <div class="section-content">
+                <p>
+                    O <strong>Projeto Social Cursinho Formiga</strong> é uma iniciativa comunitária sem fins lucrativos que oferece
+                    preparação gratuita para o ENEM, com o objetivo de democratizar o acesso ao ensino superior.
+                    Nossas aulas são ministradas por professores voluntários e estudantes universitários comprometidos com a educação.
+                    Acreditamos que todo jovem merece uma chance justa de transformar sua realidade por meio do conhecimento.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendário -->
+    <section id="calendario" class="date">
+        <div class="container">
+            <h2 class="section-title">Calendário</h2>
+
+            <!--Inserir Calendário aqui! -->
+            
+            <div class="section-content">
+                <p>
+                    As aulas ocorrem todos os sabados das 09:00 às 16:00hrs.<br>
+                    Alimentação será disponibilizada aos alunos.<br>
+                    Inscrições abertas o ano todo! Venha nos visitar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Onde Estamos -->
     <section class="onde">
-        <div class="onde-">
-            <h4>Onde estamos<br>
-                Saiba nos encontrar
-            </h4>
-            <p>===========================================================</p>
-        </div>
-    </section>
-    <br><br><br><br>
-    <section class="sociais">
-        <div class="redes">
-            <h5>Redes sociais</h5>
-            <img class="logo-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1200px-Instagram_logo_2022.svg.png">
-            <img class="logo-img" src="https://img.freepik.com/vetores-premium/va-para-a-web-visite-nosso-site-mundo-globo-com-seta-cursor-simbolo-icone-vetor_1163725-2402.jpg">
-        </div>
-    </section>
-    <br><br>
-    <section class="cont">
-        <div class="tatos">
-            <h6>Contato</h6>
-            <p>----------------------------------------------------</p>
-        </div>
-    </section>
-    <footer>
-        <div class="menu2">
-                <div class="item-menu2">Home</div>
-                <div class="item-menu2">Fotos</div>
-                <div class="item-menu2">Sobre</div>
-                <div class="item-menu2">Contatos</div>
-                <div class="item-menu2">Calendário</div>
+        <div class="container">
+            <h2 class="section-title">Onde Estamos</h2>
+            <div class="section-content">
+                <p>
+                    Rua Ieda Solange Ribeiro, 800, Jardim Ipê, São José Dos Pinhais - PR, 83055-210, Brazil 
+                </p>
+
+                <!-- Inserir Google Maps -->
             </div>
-    </footer>    
+        </div>
+    </section>
+
+    <!-- Redes Sociais -->
+    <section class="sociais">
+        <div class="container">
+            <h2 class="section-title">Redes Sociais</h2>
+            <div class="redes">
+                <a href="https://www.instagram.com/p/DIzdgB3v1R3/" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1200px-Instagram_logo_2022.svg.png" alt="Instagram" class="logo-img">
+                </a>
+                <a href="https://facebook.com/cursinhoformiga" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="logo-img">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="cont">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="section-content">
+                <p>
+                    <!-- 📧 contato@cursinhoformiga.org.br<br> -->
+                    📞 (41) 9694-9839 - Enzo Amaral - Co-Organizador
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="menu2">
+                <div class="item-menu2"><a href="#home" style="color: var(--color-pastel); text-decoration: none;">Home</a></div>
+                <div class="item-menu2"><a href="#galeria" style="color: var(--color-pastel); text-decoration: none;">Galeria</a></div>
+                <div class="item-menu2"><a href="#sobre" style="color: var(--color-pastel); text-decoration: none;">Sobre nós</a></div>
+                <div class="item-menu2"><a href="#contato" style="color: var(--color-pastel); text-decoration: none;">Contatos</a></div>
+                <div class="item-menu2"><a href="#calendario" style="color: var(--color-pastel); text-decoration: none;">Calendário</a></div>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.9rem;">
+                Site criado em 2025 por Equipe Formiga 
+            </p>
+        </div>
+    </footer>
+
 </body>
 </html>

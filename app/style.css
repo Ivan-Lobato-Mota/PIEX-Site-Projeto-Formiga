@@ -10,6 +10,13 @@
   src: url(../src/Nunito_Sans/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf); /* url of the font */
 }
 
+
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+  }
+
 body{
 
     background-color: var(--color-pastel);
@@ -48,3 +55,128 @@ ul li a.active {
     height: 3em;
     width: auto;
 }
+
+body {
+    line-height: 1.6;
+    color: var(--color-strong);
+}
+
+header {
+    width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Banner */
+.banner {
+    background: var(--color-main);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    margin-top: 0;
+}
+
+.banner h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1.2rem;
+}
+
+/* Seções gerais */
+section {
+    padding: 40px 0;
+    background-color: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: var(--color-main);
+}
+
+.section-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Galeria de fotos (simulando carrossel com grade) */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Localização e contato */
+.onde, .cont, .date {
+    background-color: var(--color-pastel);
+}
+
+/* Redes sociais */
+.sociais .redes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.sociais img {
+    height: 40px;
+    width: auto;
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-strong);
+    color: var(--color-pastel);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.menu2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.item-menu2 {
+    padding: 5px 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    ul li {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .gallery img {
+        width: 100%;
+        max-width: 300px;
+    }
+  }
