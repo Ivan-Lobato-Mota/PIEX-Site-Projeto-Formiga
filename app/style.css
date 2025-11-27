@@ -179,4 +179,99 @@ footer {
         width: 100%;
         max-width: 300px;
     }
-  }
+  }.carousel-css {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 15px;
+    padding: 20px 0;
+}
+
+.carousel-css img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    scroll-snap-align: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+.carousel-css::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel-css::-webkit-scrollbar-thumb {
+    background: var(--color-main);
+    border-radius: 20px;
+}
+/* ------------------------------
+   CARROSSEL MODERNO COM AUTOPLAY
+--------------------------------*/
+.carousel-modern {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.carousel-modern img {
+    width: 100%;
+    flex-shrink: 0;
+    object-fit: cover;
+    height: 350px;
+    border-radius: 10px;
+}
+
+/* Botões */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    border: none;
+    color: white;
+    font-size: 30px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+    transition: 0.3s;
+}
+
+.carousel-btn:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* Bolinhas */
+.carousel-dots {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.carousel-dots .dot {
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+    margin: 5px;
+    background: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-dots .dot.active {
+    background: var(--color-main);
+    transform: scale(1.2);
+}

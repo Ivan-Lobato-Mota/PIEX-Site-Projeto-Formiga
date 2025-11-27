@@ -1,0 +1,147 @@
+:root {
+    --color-pastel:#FFCF71;
+    --color-soft:#FF9D00;
+    --color-main:#B6771D;
+    --color-strong:#7B542F;
+}
+
+@font-face {
+    font-family: NunitoSans;
+    src: url(../src/Nunito_Sans/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf);
+}
+
+body{
+    background-color: var(--color-pastel);
+    font-family: NunitoSans, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: var(--color-strong);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+ul li a {
+    display: block;
+    color: var(--color-pastel);
+    text-align: center;
+    padding: 18px 16px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+ul li a:hover {
+    background-color: var(--color-soft);
+    color: #FFF;
+    transform: translateY(-2px); 
+}
+
+ul li a.active {
+    background-color: var(--color-main);
+    color: #FFF;
+}
+
+.logo-img{
+    height: 4em;
+    width: auto;
+    padding: 5px 0;
+    transition: transform 0.4s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+section h1, section h2, section h3, section h4, section h5, section h6 {
+    color: var(--color-main);
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 3px solid var(--color-soft);
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+}
+
+section h1:hover, section h2:hover, section h3:hover, section h4:hover, section h5:hover, section h6:hover {
+    color: var(--color-strong);
+    cursor: default;
+}
+
+.sociais .logo-img {
+    height: 3em;
+    margin: 0 15px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.sociais .logo-img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 5px var(--color-soft));
+}
+
+.redes {
+    text-align: center;
+}
+
+footer {
+    background-color: var(--color-strong);
+    color: var(--color-pastel);
+    padding: 20px;
+    text-align: center;
+}
+
+.menu2 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.item-menu2 a {
+    color: var(--color-pastel);
+    text-decoration: none;
+    padding: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.item-menu2 a:hover {
+    color: var(--color-soft);
+    border-bottom: 2px solid var(--color-soft);
+}
+
+.banner {
+    padding-top: 100px;
+    padding-bottom: 40px;
+    text-align: center;
+    min-height: 200px;
+    background-color: var(--color-main);
+    color: #FFF;
+    font-size: 2em;
+}
+
+.fotos, .sobre, .date, .onde, .cont {
+    padding: 40px 0;
+    text-align: center;
+}

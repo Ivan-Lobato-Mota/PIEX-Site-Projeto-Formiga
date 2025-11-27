@@ -36,12 +36,26 @@
     <section id="galeria" class="fotos">
         <div class="container">
             <h2 class="section-title">Galeria de Fotos</h2>
-            <div class="gallery">
-                <img src="../src/Foto_1.jpeg" alt="Foto 1">
-                <img src="../src/Foto_2.jpeg" alt="Foto 2">
-                <img src="../src/Foto_3.jpeg" alt="Foto 3">
-                <img src="../src/Foto_4.jpeg" alt="Foto 4">
-            </div>
+            <div class="carousel-modern">
+    <div class="carousel-track">
+        <img src="../src/Foto_1.jpeg" alt="Foto 1">
+        <img src="../src/Foto_2.jpeg" alt="Foto 2">
+        <img src="../src/Foto_3.jpeg" alt="Foto 3">
+        <img src="../src/Foto_4.jpeg" alt="Foto 4">
+        <img src="../src/Foto_5.jpeg" alt="Foto 5">
+        <img src="../src/Foto_6.jpeg" alt="Foto 6">
+        <img src="../src/Foto_7.jpeg" alt="Foto 7">
+    </div>
+
+    <!-- Botões -->
+    <button class="carousel-btn prev">&#10094;</button>
+    <button class="carousel-btn next">&#10095;</button>
+
+    <!-- Bolinhas -->
+    <div class="carousel-dots"></div>
+</div>
+
+
         </div>
     </section>
 
@@ -134,6 +148,73 @@
             </p>
         </div>
     </footer>
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+    const track = document.querySelector(".carousel-track");
+    const slides = Array.from(track.children);
+    const nextBtn = document.querySelector(".next");
+    const prevBtn = document.querySelector(".prev");
+    const dotsContainer = document.querySelector(".carousel-dots");
+
+    let index = 0;
+    const slideWidth = slides[0].getBoundingClientRect().width;
+
+    // Criar bolinhas
+    slides.forEach((_, i) => {
+        const dot = document.createElement("span");
+        dot.classList.add("dot");
+        if (i === 0) dot.classList.add("active");
+        dot.addEventListener("click", () => goToSlide(i));
+        dotsContainer.appendChild(dot);
+    });
+
+    const dots = dotsContainer.querySelectorAll(".dot");
+
+    function updateCarousel() {
+        track.style.transform = `translateX(-${index * slideWidth}px)`;
+        dots.forEach(d => d.classList.remove("active"));
+        dots[index].classList.add("active");
+    }
+
+    nextBtn.addEventListener("click", () => {
+        index = (index + 1) % slides.length;
+        updateCarousel();
+    });
+
+    prevBtn.addEventListener("click", () => {
+        index = (index - 1 + slides.length) % slides.length;
+        updateCarousel();
+    });
+
+    function goToSlide(i) {
+        index = i;
+        updateCarousel();
+    }
+
+    // ---------------------
+    // AUTOPLAY (temporizador)
+    // ---------------------
+    let tempo = 3000; // 3 segundos (ajuste aqui!)
+    let autoplay = setInterval(() => {
+        index = (index + 1) % slides.length;
+        updateCarousel();
+    }, tempo);
+
+    // Pausar ao passar o mouse
+    document.querySelector(".carousel-modern").addEventListener("mouseenter", () => {
+        clearInterval(autoplay);
+    });
+
+    // Retomar ao sair
+    document.querySelector(".carousel-modern").addEventListener("mouseleave", () => {
+        autoplay = setInterval(() => {
+            index = (index + 1) % slides.length;
+            updateCarousel();
+        }, tempo);
+    });
+});
+</script>
+
 
 </body>
 </html>
